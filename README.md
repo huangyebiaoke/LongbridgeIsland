@@ -28,6 +28,12 @@
 
 > 四张截图均来自 iPhone 17（2026-12-18 夜盘）。开发中模拟器验证图（曲线对齐 / 坐标轴 probe）在 `docs/` 下。
 
+## 下载
+
+- [最新 Release](https://github.com/huangyebiaoke/LongbridgeIsland/releases/latest) 提供 `LongbridgeIsland.ipa`（v1.0.0）
+- ⚠️ 附带的 IPA 是 **development 签名**（个人开发证书，有效期至 2026-12-24），
+  只能装在签名描述文件里已注册的设备上。其他设备请按下面「构建与安装」用自己的 Team 编译。
+
 ## 环境要求
 
 - Xcode 26 / iOS 17+（真机需 iOS 16.1+ 才有灵动岛，实际以 iPhone 14 Pro 及以上为准）
