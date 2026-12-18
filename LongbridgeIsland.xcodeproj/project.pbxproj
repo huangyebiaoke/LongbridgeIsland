@@ -1,0 +1,527 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06A03DE7650113B1E57A3AF3 /* QuoteSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BA6D437773D995002610A9E /* QuoteSnapshot.swift */; };
+		06F38A7ABC693DC496E0076C /* ChartSeries.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1543DFD89CE0521F538F6508 /* ChartSeries.swift */; };
+		08EE4880482DF143A1C31D7A /* ActivityDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2991ED83D3994CA8F17C4410 /* ActivityDiagnostics.swift */; };
+		23A2BB20A1E1FE07313A1AD2 /* StockWatchAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 273921F9096B90CD910A5213 /* StockWatchAttributes.swift */; };
+		304D5916E20E69CA05C3ABFF /* MarketCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 370D186994CD1AF61DF3BA7C /* MarketCalendar.swift */; };
+		34569BD71406374A81CD814F /* LBConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0989925A2C16EFE3F4952061 /* LBConfig.swift */; };
+		378FD8E7A02E56B0514BE803 /* MarketCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 370D186994CD1AF61DF3BA7C /* MarketCalendar.swift */; };
+		3BBFEE4572DC30731FECF194 /* IslandQuote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F503800FF2B38ECFB9CEDFA /* IslandQuote.swift */; };
+		3C87E7112DCD0892DC76340E /* ChartAxis.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E64140AC887F20868475682 /* ChartAxis.swift */; };
+		40B92A8EFBDEB2B98C771FC8 /* TradeTick.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CE7A7BE54ADDD209EB780C6 /* TradeTick.swift */; };
+		4AC5E4006F7E1A6011AE57CD /* LiveActivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 087C5540E52DC9378FC22977 /* LiveActivityManager.swift */; };
+		5AACC3860C06603D09C08868 /* BackgroundKeepAlive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FE2F59D21B91ABC91BE5832 /* BackgroundKeepAlive.swift */; };
+		68A0355B6E1619EC6E8325C4 /* LongbridgeIslandApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28F8666B9C127B44565AFB0B /* LongbridgeIslandApp.swift */; };
+		7B9AC20526D381DCBA38E45F /* LongbridgeIslandWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B6EFB0A85612A8C90B995D84 /* LongbridgeIslandWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7CA05EDEFB756435D515F52F /* WatchlistStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7C53BBB12C15CA9B84F2871 /* WatchlistStore.swift */; };
+		833C5F005266625DE0AACD45 /* QuoteSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BA6D437773D995002610A9E /* QuoteSnapshot.swift */; };
+		8E4F92027C510AA7DE9F0588 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAF7A3D71AFF81FD2EB0A13D /* AppModel.swift */; };
+		8E58D92C06AEB688E25511DE /* Gzip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 885C19D82AF89340A14E423E /* Gzip.swift */; };
+		A4F2550F1164A190CB4EA2C8 /* StockWatchAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 273921F9096B90CD910A5213 /* StockWatchAttributes.swift */; };
+		A9F86B1D2EC13746B443F57D /* LongbridgeClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F352A7137D0D9496A0BB0B3 /* LongbridgeClient.swift */; };
+		AEFCB21B60931D9B214645DF /* ChartAxis.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E64140AC887F20868475682 /* ChartAxis.swift */; };
+		B1046E1F043CBF3382E5EFE0 /* MainQuoteCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11F32BB38E76AA1A4B850F5 /* MainQuoteCard.swift */; };
+		B2D7D5351CB6E93D382EB3A9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FB8F32F347D1D40E584C316 /* ContentView.swift */; };
+		C3DED1A68BD025E468EE7AC0 /* IslandLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55670DCBE0E913C47E147EEF /* IslandLog.swift */; };
+		C7E794912123F22F1E266986 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B23BF82EF785553BB3AFC13 /* LoginView.swift */; };
+		CBFDFC62B0578B8AD144B115 /* CredentialStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23A1ADADC069E5C85D51DCBD /* CredentialStore.swift */; };
+		D38690FCDAF4829C483C698F /* IslandQuote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F503800FF2B38ECFB9CEDFA /* IslandQuote.swift */; };
+		D9C135F446A419973E72FB1C /* QuoteDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 022EDEE04BF33614D22607E8 /* QuoteDetailView.swift */; };
+		E0DFCBDDC5DFF5CECB4F599A /* StockLiveActivityWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01014006957649D82641BC77 /* StockLiveActivityWidget.swift */; };
+		FE0EB28103B58605D78BBC93 /* Protobuf.swift in Sources */ = {isa = PBXBuildFile; fileRef = F85B2AFE8491BEB44F2654FA /* Protobuf.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8A75523F5CFA00292FCFC37A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 81AB445567250BE60741E94A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1E7F561D2B05E2CCBDA58936;
+			remoteInfo = LongbridgeIslandWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		112A0A7633AF46FBB4E1800D /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				7B9AC20526D381DCBA38E45F /* LongbridgeIslandWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		01014006957649D82641BC77 /* StockLiveActivityWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StockLiveActivityWidget.swift; sourceTree = "<group>"; };
+		022EDEE04BF33614D22607E8 /* QuoteDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuoteDetailView.swift; sourceTree = "<group>"; };
+		087C5540E52DC9378FC22977 /* LiveActivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityManager.swift; sourceTree = "<group>"; };
+		0989925A2C16EFE3F4952061 /* LBConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LBConfig.swift; sourceTree = "<group>"; };
+		1543DFD89CE0521F538F6508 /* ChartSeries.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartSeries.swift; sourceTree = "<group>"; };
+		20C64BC3AE587D669157A89C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		23A1ADADC069E5C85D51DCBD /* CredentialStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CredentialStore.swift; sourceTree = "<group>"; };
+		273921F9096B90CD910A5213 /* StockWatchAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StockWatchAttributes.swift; sourceTree = "<group>"; };
+		28F8666B9C127B44565AFB0B /* LongbridgeIslandApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LongbridgeIslandApp.swift; sourceTree = "<group>"; };
+		2991ED83D3994CA8F17C4410 /* ActivityDiagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityDiagnostics.swift; sourceTree = "<group>"; };
+		2B23BF82EF785553BB3AFC13 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		33752A132DE203867CF7CA6D /* LongbridgeIsland.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LongbridgeIsland.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		370D186994CD1AF61DF3BA7C /* MarketCalendar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketCalendar.swift; sourceTree = "<group>"; };
+		3E64140AC887F20868475682 /* ChartAxis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartAxis.swift; sourceTree = "<group>"; };
+		4CE7A7BE54ADDD209EB780C6 /* TradeTick.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TradeTick.swift; sourceTree = "<group>"; };
+		4F503800FF2B38ECFB9CEDFA /* IslandQuote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IslandQuote.swift; sourceTree = "<group>"; };
+		4FB8F32F347D1D40E584C316 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		55670DCBE0E913C47E147EEF /* IslandLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IslandLog.swift; sourceTree = "<group>"; };
+		5BA6D437773D995002610A9E /* QuoteSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuoteSnapshot.swift; sourceTree = "<group>"; };
+		6FE2F59D21B91ABC91BE5832 /* BackgroundKeepAlive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundKeepAlive.swift; sourceTree = "<group>"; };
+		885C19D82AF89340A14E423E /* Gzip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gzip.swift; sourceTree = "<group>"; };
+		8F352A7137D0D9496A0BB0B3 /* LongbridgeClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LongbridgeClient.swift; sourceTree = "<group>"; };
+		B6EFB0A85612A8C90B995D84 /* LongbridgeIslandWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = LongbridgeIslandWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		C19C848FDA97F4269B4FED5E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C7C53BBB12C15CA9B84F2871 /* WatchlistStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchlistStore.swift; sourceTree = "<group>"; };
+		DAF7A3D71AFF81FD2EB0A13D /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		F11F32BB38E76AA1A4B850F5 /* MainQuoteCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainQuoteCard.swift; sourceTree = "<group>"; };
+		F85B2AFE8491BEB44F2654FA /* Protobuf.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Protobuf.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0C036229BEFAE2759F62FD23 = {
+			isa = PBXGroup;
+			children = (
+				72BF4B397E6170A20B41D5DA /* App */,
+				159924B62B67B4CED00FB5E3 /* Core */,
+				12DFC0A814D296E165301FB1 /* Shared */,
+				E3312CC70693CA8B1C6E08A2 /* Widget */,
+				FBE6632F7D7DF87DE6D838A9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		12DFC0A814D296E165301FB1 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				273921F9096B90CD910A5213 /* StockWatchAttributes.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		159924B62B67B4CED00FB5E3 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				2991ED83D3994CA8F17C4410 /* ActivityDiagnostics.swift */,
+				6FE2F59D21B91ABC91BE5832 /* BackgroundKeepAlive.swift */,
+				3E64140AC887F20868475682 /* ChartAxis.swift */,
+				1543DFD89CE0521F538F6508 /* ChartSeries.swift */,
+				23A1ADADC069E5C85D51DCBD /* CredentialStore.swift */,
+				885C19D82AF89340A14E423E /* Gzip.swift */,
+				55670DCBE0E913C47E147EEF /* IslandLog.swift */,
+				4F503800FF2B38ECFB9CEDFA /* IslandQuote.swift */,
+				0989925A2C16EFE3F4952061 /* LBConfig.swift */,
+				087C5540E52DC9378FC22977 /* LiveActivityManager.swift */,
+				8F352A7137D0D9496A0BB0B3 /* LongbridgeClient.swift */,
+				370D186994CD1AF61DF3BA7C /* MarketCalendar.swift */,
+				F85B2AFE8491BEB44F2654FA /* Protobuf.swift */,
+				5BA6D437773D995002610A9E /* QuoteSnapshot.swift */,
+				4CE7A7BE54ADDD209EB780C6 /* TradeTick.swift */,
+				C7C53BBB12C15CA9B84F2871 /* WatchlistStore.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		72BF4B397E6170A20B41D5DA /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DAF7A3D71AFF81FD2EB0A13D /* AppModel.swift */,
+				4FB8F32F347D1D40E584C316 /* ContentView.swift */,
+				C19C848FDA97F4269B4FED5E /* Info.plist */,
+				2B23BF82EF785553BB3AFC13 /* LoginView.swift */,
+				28F8666B9C127B44565AFB0B /* LongbridgeIslandApp.swift */,
+				F11F32BB38E76AA1A4B850F5 /* MainQuoteCard.swift */,
+				022EDEE04BF33614D22607E8 /* QuoteDetailView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E3312CC70693CA8B1C6E08A2 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				20C64BC3AE587D669157A89C /* Info.plist */,
+				01014006957649D82641BC77 /* StockLiveActivityWidget.swift */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		FBE6632F7D7DF87DE6D838A9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				33752A132DE203867CF7CA6D /* LongbridgeIsland.app */,
+				B6EFB0A85612A8C90B995D84 /* LongbridgeIslandWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1E7F561D2B05E2CCBDA58936 /* LongbridgeIslandWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 060278F9385DD6EEC29DF23B /* Build configuration list for PBXNativeTarget "LongbridgeIslandWidget" */;
+			buildPhases = (
+				F346EA78434210BE27835BEB /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LongbridgeIslandWidget;
+			packageProductDependencies = (
+			);
+			productName = LongbridgeIslandWidget;
+			productReference = B6EFB0A85612A8C90B995D84 /* LongbridgeIslandWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		B8281BFEDC98856D63A5C783 /* LongbridgeIsland */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13FA58EE2980CB19A4CFC00B /* Build configuration list for PBXNativeTarget "LongbridgeIsland" */;
+			buildPhases = (
+				8C9D4E3AD6A03E12AFD40D34 /* Sources */,
+				112A0A7633AF46FBB4E1800D /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				641D03282587E6CBE83E4110 /* PBXTargetDependency */,
+			);
+			name = LongbridgeIsland;
+			packageProductDependencies = (
+			);
+			productName = LongbridgeIsland;
+			productReference = 33752A132DE203867CF7CA6D /* LongbridgeIsland.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		81AB445567250BE60741E94A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1E7F561D2B05E2CCBDA58936 = {
+						DevelopmentTeam = 4AY8NVCRVK;
+						ProvisioningStyle = Automatic;
+					};
+					B8281BFEDC98856D63A5C783 = {
+						DevelopmentTeam = 4AY8NVCRVK;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = EC493909E7A1BAB71D62B116 /* Build configuration list for PBXProject "LongbridgeIsland" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0C036229BEFAE2759F62FD23;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FBE6632F7D7DF87DE6D838A9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B8281BFEDC98856D63A5C783 /* LongbridgeIsland */,
+				1E7F561D2B05E2CCBDA58936 /* LongbridgeIslandWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8C9D4E3AD6A03E12AFD40D34 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				08EE4880482DF143A1C31D7A /* ActivityDiagnostics.swift in Sources */,
+				8E4F92027C510AA7DE9F0588 /* AppModel.swift in Sources */,
+				5AACC3860C06603D09C08868 /* BackgroundKeepAlive.swift in Sources */,
+				3C87E7112DCD0892DC76340E /* ChartAxis.swift in Sources */,
+				06F38A7ABC693DC496E0076C /* ChartSeries.swift in Sources */,
+				B2D7D5351CB6E93D382EB3A9 /* ContentView.swift in Sources */,
+				CBFDFC62B0578B8AD144B115 /* CredentialStore.swift in Sources */,
+				8E58D92C06AEB688E25511DE /* Gzip.swift in Sources */,
+				C3DED1A68BD025E468EE7AC0 /* IslandLog.swift in Sources */,
+				D38690FCDAF4829C483C698F /* IslandQuote.swift in Sources */,
+				34569BD71406374A81CD814F /* LBConfig.swift in Sources */,
+				4AC5E4006F7E1A6011AE57CD /* LiveActivityManager.swift in Sources */,
+				C7E794912123F22F1E266986 /* LoginView.swift in Sources */,
+				A9F86B1D2EC13746B443F57D /* LongbridgeClient.swift in Sources */,
+				68A0355B6E1619EC6E8325C4 /* LongbridgeIslandApp.swift in Sources */,
+				B1046E1F043CBF3382E5EFE0 /* MainQuoteCard.swift in Sources */,
+				378FD8E7A02E56B0514BE803 /* MarketCalendar.swift in Sources */,
+				FE0EB28103B58605D78BBC93 /* Protobuf.swift in Sources */,
+				D9C135F446A419973E72FB1C /* QuoteDetailView.swift in Sources */,
+				06A03DE7650113B1E57A3AF3 /* QuoteSnapshot.swift in Sources */,
+				23A2BB20A1E1FE07313A1AD2 /* StockWatchAttributes.swift in Sources */,
+				40B92A8EFBDEB2B98C771FC8 /* TradeTick.swift in Sources */,
+				7CA05EDEFB756435D515F52F /* WatchlistStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F346EA78434210BE27835BEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AEFCB21B60931D9B214645DF /* ChartAxis.swift in Sources */,
+				3BBFEE4572DC30731FECF194 /* IslandQuote.swift in Sources */,
+				304D5916E20E69CA05C3ABFF /* MarketCalendar.swift in Sources */,
+				833C5F005266625DE0AACD45 /* QuoteSnapshot.swift in Sources */,
+				E0DFCBDDC5DFF5CECB4F599A /* StockLiveActivityWidget.swift in Sources */,
+				A4F2550F1164A190CB4EA2C8 /* StockWatchAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		641D03282587E6CBE83E4110 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1E7F561D2B05E2CCBDA58936 /* LongbridgeIslandWidget */;
+			targetProxy = 8A75523F5CFA00292FCFC37A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		39BEDF0462D54AAF4B88FA9F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dylan.longbridgeisland;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		68C11F050AA4D2F4D15E14E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dylan.longbridgeisland;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		75FCD32CFF742B6E98955DC7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 4AY8NVCRVK;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		833E7AFAC38EF3F227F95483 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dylan.longbridgeisland.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9C1DE3A8FA32C63919083BEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4AY8NVCRVK;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D9C8F4A3706B9FFFBE27E601 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dylan.longbridgeisland.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		060278F9385DD6EEC29DF23B /* Build configuration list for PBXNativeTarget "LongbridgeIslandWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D9C8F4A3706B9FFFBE27E601 /* Debug */,
+				833E7AFAC38EF3F227F95483 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		13FA58EE2980CB19A4CFC00B /* Build configuration list for PBXNativeTarget "LongbridgeIsland" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				39BEDF0462D54AAF4B88FA9F /* Debug */,
+				68C11F050AA4D2F4D15E14E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EC493909E7A1BAB71D62B116 /* Build configuration list for PBXProject "LongbridgeIsland" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C1DE3A8FA32C63919083BEE /* Debug */,
+				75FCD32CFF742B6E98955DC7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 81AB445567250BE60741E94A /* Project object */;
+}
